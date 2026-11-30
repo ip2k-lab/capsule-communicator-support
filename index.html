@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Setup and troubleshooting for CAPSULE COMMUNICATOR, the macOS monitor and controller for GoPro MISSION 1 PRO and MISSION 1 PRO ILS.">
+  <title>CAPSULE COMMUNICATOR Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --surface: #faf4ed;
+      --text: #575279;
+      --accent: #286983;
+      --line: #9893a5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #232136;
+        --text: #e0def4;
+        --accent: #9ccfd8;
+        --line: #908caa;
+      }
+    }
+    body {
+      margin: 0;
+      padding: clamp(1.25rem, 5vw, 4rem);
+      background: var(--surface);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    main { max-width: 42rem; margin: auto; }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin-block: 0 .75rem; }
+    h2 { font-size: 1.25rem; margin-block: 0 .75rem; }
+    section { border-block-start: 1px solid var(--line); margin-block-start: 1.75rem; padding-block-start: 1.5rem; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    li + li { margin-block-start: .55rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CAPSULE COMMUNICATOR Support</h1>
+      <p>Help with the macOS camera monitor and controller for GoPro MISSION 1 PRO and MISSION 1 PRO ILS. Requires macOS 15 or later.</p>
+    </header>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact support</h2>
+      <p><a href="https://github.com/ip2k-lab/capsule-communicator-support/issues/new">Open a support request on GitHub</a> or <a href="https://github.com/ip2k-lab/capsule-communicator-support/issues">check existing issues</a>. You’ll need a free GitHub account to post.</p>
+      <p>Include your app build and macOS version, your camera model and firmware, and the steps to reproduce the issue. GitHub issues are public, so leave out camera serial numbers, stream keys, personal footage, and raw diagnostic logs.</p>
+      <p>Beta testers can send private feedback from the app’s page in TestFlight using <strong>Send Beta Feedback</strong>.</p>
+    </section>
+    <section aria-labelledby="setup">
+      <h2 id="setup">Connect a camera</h2>
+      <ol>
+        <li>Turn on your GoPro and connect it to your Mac with a USB data cable. Allow USB access on the camera if prompted.</li>
+        <li>Open CAPSULE COMMUNICATOR, choose the camera from the selector above the monitor, and select <strong>Start Preview</strong>. Allow local network access in macOS if prompted.</li>
+        <li>If the camera is missing, try another data cable or a direct USB port. For GoPro Labs firmware with USB disabled, use <strong>Connection Options → Show Labs USB Allow QR</strong> and scan the code with the camera.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="webcam">
+      <h2 id="webcam">Use the GoPro as a webcam</h2>
+      <ol>
+        <li>Open <strong>Outputs</strong>, choose <strong>Webcam</strong>, and select <strong>Install Camera Extension</strong> if offered.</li>
+        <li>In <strong>System Settings → General → Login Items &amp; Extensions</strong>, open <strong>Camera Extensions</strong> and enable CAPSULE COMMUNICATOR Camera.</li>
+        <li>Enable <strong>Publish Webcam</strong>, start Webcam, and select the <strong>CC-GPM1P</strong> device with the matching serial suffix in your video app. Choose your microphone separately.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
